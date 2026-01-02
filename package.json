@@ -12,9 +12,7 @@
     "radar",
     "address-autocomplete",
     "geocoding",
-    "location-search",
-    "react-component",
-    "typescript"
+    "auto-release"
   ],
   "scripts": {
     "dev": "vite",
