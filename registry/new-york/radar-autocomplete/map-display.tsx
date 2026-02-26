@@ -1,10 +1,13 @@
 import Radar from "radar-sdk-js"
+import { createMapsPlugin } from "@radarlabs/plugin-maps"
 import { useEffect, useRef } from "react"
 
 import { cn } from "@/lib/utils"
 import { RADAR_API_KEY } from "@/utils/constants"
 
-import "radar-sdk-js/dist/radar.css"
+import "@radarlabs/plugin-maps/dist/radar-maps.css"
+
+Radar.registerPlugin(createMapsPlugin())
 
 /**
  * Geolocation point with longitude and latitude coordinates

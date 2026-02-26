@@ -1,7 +1,7 @@
 import { useState } from "react"
 
 import { RadarAutocompleteInput } from "@/registry/new-york/radar-autocomplete/radar-autocomplete"
-import type { RadarAddress } from "radar-sdk-js/dist/types"
+import type { RadarAddress } from "radar-sdk-js"
 
 export default function BasicAddressSearchExample() {
   const [selectedAddress, setSelectedAddress] = useState<RadarAddress | null>(
