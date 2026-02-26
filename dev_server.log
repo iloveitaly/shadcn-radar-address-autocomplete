@@ -1,0 +1,10 @@
+
+> shadcn-radar-address-autocomplete@0.1.0 dev
+> vite
+
+
+  VITE v7.2.4  ready in 416 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`

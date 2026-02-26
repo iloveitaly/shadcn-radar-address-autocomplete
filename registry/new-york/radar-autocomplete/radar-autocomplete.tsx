@@ -1,6 +1,10 @@
 import * as React from "react"
 import { Command as CommandPrimitive } from "cmdk"
 import Radar from "radar-sdk-js"
+import { createAutocompletePlugin } from "@radarlabs/plugin-autocomplete"
+
+Radar.registerPlugin(createAutocompletePlugin())
+
 import {
   useCallback,
   useEffect,
@@ -15,7 +19,7 @@ import { MapPin, SearchIcon, X } from "lucide-react"
 
 import { Command, CommandItem, CommandList } from "@/components/ui/command"
 import { cn, debounce } from "@/lib/utils"
-import type { RadarAddress } from "radar-sdk-js/dist/types"
+import type { RadarAddress } from "radar-sdk-js"
 
 // 1p and others can improperly detect and autofill form fields, use `{...NO_AUTOFILL_PROPS}` to prevent this
 const NO_AUTOFILL_PROPS = {
